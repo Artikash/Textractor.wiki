@@ -1,3 +1,4 @@
+NOTE: This list is far from exhaustive. Many games that do not use any of these will be successfully auto-hooked.
 <br>-Unity/Mono
 <br>-RPG Maker MV
 <br>-Tyranobuilder
