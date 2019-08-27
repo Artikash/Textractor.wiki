@@ -20,4 +20,4 @@ Yup. Use the `Thread Linker` extension.
 Probably. If that program can receive text via the clipboard then use the `Copy to Clipboard` extension and enable clipboard monitoring in the other program.
 
 ## I'm getting an "error while translating" error message!
-The translation APIs temp ban you if you use them too much. Try restarting Textractor, that might fix it. If not, wait a few hours then try again. If you're still getting that error message post an issue.
+The translation APIs temp ban you if you use them too much. Try restarting Textractor, that might fix it. If not, wait (or use a different translation api) for a few hours then try again. If you're still getting that error message post an issue.
