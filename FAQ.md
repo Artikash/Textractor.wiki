@@ -1,5 +1,8 @@
 # Frequently Asked Questions
 
+## How do I make `Extra Window` transparent?
+Change the alpha value of the background/text colors.
+
 ## Textractor is extracting text *mostly* correctly, but there's some extra characters as markup/garbage (e.g. a `\n` in place of every line break). Is there a way to clean the text?
 Yup, use the `Regex Filter` or `Replacer` extension. Remember to put the extension near the top of the list so the other extensions see the cleaned text.
 
