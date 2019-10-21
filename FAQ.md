@@ -10,7 +10,7 @@ Oof, looks like you found a game with an engine that Textractor doesn't natively
 
 If you find yourself needing to use either of those techniques, please post an issue. It's very useful for me to keep track of which games are not currently working with Textractor, so that I can figure out which game engines they use and add native support. However I probably won't fix it unless and until I find some other games using the same engine.
 
-# I'm getting white boxes when extracting non-English text.
+## I'm getting white boxes when extracting non-English text.
 Try changing the font (right click the text output box and click `Font`) to something that supports the language of the text you're trying to extract.
 
 ## How do I make `Extra Window` transparent?
