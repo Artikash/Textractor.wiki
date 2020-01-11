@@ -1,0 +1,3 @@
+- [Offline translation using LEC](https://github.com/uyjulian/LECTranslate/releases)
+- [Offline Japanese translation using ATLAS](https://github.com/uyjulian/AtlasTranslate/releases)
+- [Send text to browser via Qt Websockets](https://github.com/2yu3/Textractor-BrowserExtension)
