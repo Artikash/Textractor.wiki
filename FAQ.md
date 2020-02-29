@@ -19,9 +19,6 @@ If you find yourself needing to use either of those techniques, please post an i
 ## I'm getting white boxes when extracting non-English text.
 Try changing the font (right click the text output box and click `Font`) to something that supports the language of the text you're trying to extract.
 
-## How do I make `Extra Window` transparent?
-Change the alpha value of the background/text colors.
-
 ## Can I pre-translate names before they're sent to Bing/Google Translate?
 Yup. Use the `Replacer` extension. Remember to move it to a place in the extension list above the translation extension.
 
