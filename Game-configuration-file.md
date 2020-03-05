@@ -1,1 +1,1 @@
-# TODO: document TextractorConfig.txt
+Currently the only game engine which supports configuration is Mono. See https://github.com/Artikash/Textractor/issues/307
